@@ -1,0 +1,6 @@
+print("Hello,World!")
+print("My name is python")
+print("I will change your life")
+print(2 + 2)
+print(100 * 365)
+print("WINET " + "" + "Python University")
